@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Yiğit Sayfası</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    font-family: "Segoe UI", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #1e3c72, #2a5298);
+  }
+
+  /* Dalga animasyonları */
+  .wave {
+    position: absolute;
+    bottom: 0;
+    width: 200%;
+    height: 200px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 43% 57% 52% 48% / 55% 45% 55% 45%;
+    animation: waveAnim 6s ease-in-out infinite alternate;
+    z-index: 0;
+  }
+
+  .wave.wave2 {
+    bottom: 20px;
+    animation-duration: 8s;
+    opacity: 0.2;
+  }
+
+  .wave.wave3 {
+    bottom: 40px;
+    animation-duration: 10s;
+    opacity: 0.15;
+  }
+
+  @keyframes waveAnim {
+    0% { transform: translateX(0) translateY(0) rotate(0deg); }
+    50% { transform: translateX(50px) translateY(-15px) rotate(2deg); }
+    100% { transform: translateX(0) translateY(0) rotate(0deg); }
+  }
+
+  h1 {
+    position: relative;
+    z-index: 1;
+    font-size: 50px;
+    color: white;
+    padding: 20px 40px;
+    border: 2px solid #00bfff;
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+
+  h1:hover {
+    background-color: #00bfff;
+    color: #000;
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #00bfff;
+  }
+
+  .button {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    background-color: #800080;
+    color: white;
+    padding: 15px 35px;
+    font-size: 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px #800080;
+    text-decoration: none;
+    z-index: 1;
+  }
+
+  .button:hover {
+    background-color: #4b004b;
+    box-shadow: 0 0 25px #800080;
+    transform: scale(1.05);
+  }
+
+  /* Beşiktaş armayı CSS ile simule et */
+  .armas {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    width: 80px;
+    height: 80px;
+    z-index: 1;
+    background: black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 0 15px white;
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+  <!-- Ortadaki yazı artık bir link -->
+  <a href="Untitled-2.html" style="text-decoration:none;">
+    <h1>Yiğit okula git aq</h1>
+  </a>
+
+  <!-- Dalga katmanları -->
+  <div class="wave"></div>
+  <div class="wave wave2"></div>
+  <div class="wave wave3"></div>
+
+  <!-- Beşiktaş armayı simule -->
+  <div class="armas">BJK</div>
+</body>
+</html>
